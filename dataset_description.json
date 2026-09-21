@@ -18,5 +18,6 @@
     "EthicsApprovals": [
         "Approved by the Nirma University ethical committee"
     ],
-    "HowToAcknowledge": "Please cite this dataset when using it."
+    "HowToAcknowledge": "Please cite this dataset when using it.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds008851.v1.0.0"
 }

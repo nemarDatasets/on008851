@@ -1,0 +1,9 @@
+name	type	units	sampling_frequency	status
+Fp1	EEG	µV	250.0	good
+Fp2	EEG	µV	250.0	good
+F3	EEG	µV	250.0	good
+F4	EEG	µV	250.0	good
+O1	EEG	µV	250.0	good
+O2	EEG	µV	250.0	good
+Fz	EEG	µV	250.0	good
+Pz	EEG	µV	250.0	good

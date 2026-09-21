@@ -1,22 +1,22 @@
 {
-  "Name": "Alcohol cue-reactivity EEG: alcohol use disorder vs control (Neuphony FlexCap)",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Authors": [
-    "Nidhi Patel",
-    "Dr.Jaiprakash Verma",
-    "Dr.Swati Jain"
-  ],
-  "GeneratedBy": [
-    {
-      "Name": "MNE-BIDS",
-      "Version": "0.19.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
-    }
-  ],
-  "License": "CC0",
-  "EthicsApprovals": [
-    "Approved by the Nirma University ethics committee"
-  ],
-  "HowToAcknowledge": "Please cite this dataset when using it."
+    "Name": "EEG Data for Emotion Recognition: Alcohol Cue-Reactivity Dataset (Alcohol Dependence vs Healthy Controls)",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Nidhi Patel",
+        "Dr.Jaiprakash Verma",
+        "Dr.Swati Jain"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "MNE-BIDS",
+            "Version": "0.19.0",
+            "CodeURL": "https://mne.tools/mne-bids/"
+        }
+    ],
+    "License": "CC0",
+    "EthicsApprovals": [
+        "Approved by the Nirma University ethics committee"
+    ],
+    "HowToAcknowledge": "Please cite this dataset when using it."
 }

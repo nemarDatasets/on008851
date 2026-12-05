@@ -1,29 +1,70 @@
 {
   "version": "2.0",
-  "dataset_id": "on008851",
-  "source": "openneuro",
-  "source_id": "ds008851",
+  "pipeline_stage": "validated",
   "title": "EEG Data for Emotion Recognition: Alcohol Cue-Reactivity Dataset (Alcohol Dependence vs Healthy Controls)",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Nidhi Patel": {},
     "Dr.Jaiprakash Verma": {},
     "Dr.Swati Jain": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008851.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008851",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008851",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "233 MB (182 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".mp4",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "description": "This dataset contains 8-channel dry-electrode EEG recorded from 60 male participants (30 with alcohol use disorder and 30 healthy controls) while they watched alcohol-related and neutral audiovisual stimuli. Stimuli included an alcohol bottle image, happy and sad alcohol-themed videos, a control beverage video, and relaxation segments, intended to evoke different emotional states for emotion recognition. Each participant completed up to three 116 s trials, giving 180 raw, unfiltered recordings in BIDS format.",
+  "methods_description": "EEG was recorded with a Neuphony FlexCap (8 dry electrodes: Fp1, Fp2, F3, F4, O1, O2, Fz, Pz; 10-20 system; A1/A2 reference) at 250 Hz. Each trial was trimmed to the 116 s stimulus sequence and labelled by stimulus segment. No filtering, re-referencing, or artifact removal was applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "emotion recognition"
+    },
+    {
+      "term": "cue reactivity"
+    },
+    {
+      "term": "Alcohol Drinking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000428"
+    },
+    {
+      "term": "alcohol use disorder"
+    },
+    {
+      "term": "dry electrodes"
+    }
+  ],
+  "source_hash": "92522ddd04e3b48261b4da6d72d6d5f44d69afba9c3273d3c78b87132f886f43"
 }

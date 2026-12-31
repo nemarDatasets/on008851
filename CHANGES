@@ -1,2 +1,4 @@
+1.0.1 2026-12-23
+  - Dataset renamed to ACE-EEG (Alcohol Cue and Emotion EEG). No changes to the EEG data.
 1.0.0 2026-09-21
   -    Initial release of the dataset.

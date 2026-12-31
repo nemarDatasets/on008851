@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG Data for Emotion Recognition: Alcohol Cue-Reactivity Dataset (Alcohol Dependence vs Healthy Controls)",
-  "description": "This dataset contains EEG recorded from 60 male participants (30 with alcohol use disorder and 30 healthy controls) while they watched alcohol-related and neutral audiovisual stimuli. Happy and sad alcohol-themed videos were included to evoke positive and negative emotional states, supporting emotion recognition and alcohol cue-reactivity research. Recordings were made with an 8-channel dry-electrode portable headset and are provided as minimally processed EDF files in BIDS format.",
-  "methods_description": "EEG was recorded with a Neuphony FlexCap (8 dry electrodes: Fp1, Fp2, F3, F4, O1, O2, Fz, Pz; A1/A2 reference; 250 Hz sampling rate). Each participant completed up to 3 trials of a 116 s stimulus sequence including baseline nature video, alcohol bottle image, relaxation, happy and sad alcoholic videos, and a non-alcoholic beverage control video. Data were only trimmed and labelled by stimulus segment, with no filtering, re-referencing, or artifact removal.",
+  "title": "ACE-EEG: An EEG dataset of emotional responses and alcohol cue-reactivity in alcohol dependence versus healthy controls",
+  "description": "This dataset contains 8-channel dry-electrode EEG recorded from 30 males with alcohol use disorder and 30 healthy male controls while they watched alcohol-related and neutral audiovisual stimuli. Stimuli included happy and sad alcoholic videos intended to evoke positive and negative emotional states, which supports emotion recognition and alcohol cue-reactivity analyses. Each participant completed up to three 116-second trials. The data are raw, trimmed, and labelled according to the stimulus segments.",
+  "methods_description": "EEG was recorded with a portable Neuphony FlexCap (8 dry electrodes at Fp1, Fp2, F3, F4, O1, O2, Fz and Pz, 10-20 system, A1/A2 reference, 250 Hz sampling). Each trial lasted 116 s and presented a baseline nature video, an alcohol bottle image, relaxation periods, happy and sad alcoholic videos, and a control beverage video. Recordings were only trimmed and labelled; no filtering, re-referencing or artifact removal was applied.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,21 +16,21 @@
       "term": "EEG"
     },
     {
-      "term": "emotion recognition"
-    },
-    {
-      "term": "alcohol cue-reactivity"
-    },
-    {
-      "term": "Alcohol Drinking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000428"
-    },
-    {
       "term": "alcohol use disorder"
     },
     {
+      "term": "cue reactivity"
+    },
+    {
+      "term": "emotion recognition"
+    },
+    {
       "term": "dry electrodes"
+    },
+    {
+      "term": "Alcoholism",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000437"
     }
   ],
   "related_identifiers": [
@@ -45,7 +45,7 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.18112/openneuro.ds008851.v1.0.0",
+      "identifier": "10.18112/openneuro.ds008851.v1.0.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
@@ -66,5 +66,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ad87ea79630b35dddffd9747953782b62dfb1a8133afdf9fee206499651eab4b"
+  "source_hash": "5b010cfe4b9f786a562ed57a2f08776a9251efc8c12cc0499ce3e510bfda7833"
 }
